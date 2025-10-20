@@ -1,0 +1,14 @@
+================================================================================
+TMDB MOVIE DATA ANALYSIS - SUMMARY REPORT
+================================================================================
+
+Dataset Overview:
+  Total movies: 18
+  Franchise movies: 16
+  Standalone movies: 2
+
+Financial Metrics:
+  Average budget: $215.44M
+  Average revenue: $1691.83M
+  Average profit: $1476.39M
+  Average ROI: 8.18x
